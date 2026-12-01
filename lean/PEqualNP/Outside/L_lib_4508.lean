@@ -17,3 +17,4 @@ rel = hull 3 rel) := by
   have h2 := key.mpr ⟨fun p => if p = ![false, false, false, false] then 2 else if p = ![true, false, false, false] then 1 else if p = ![false, true, false, false] then 1 else 0, by decide +kernel, by decide +kernel⟩
   revert h2
   decide +kernel
+
