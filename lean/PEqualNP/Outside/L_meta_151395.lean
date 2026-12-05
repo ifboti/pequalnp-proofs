@@ -12,3 +12,4 @@ theorem PEqualNP.Outside.L_meta_151395 :
       simp only [List.mem_cons, List.not_mem_nil, or_false] at hg
       rcases hg with rfl | rfl | rfl | rfl | rfl | rfl <;> simp,
     by decide +kernel, by decide +kernel⟩
+
